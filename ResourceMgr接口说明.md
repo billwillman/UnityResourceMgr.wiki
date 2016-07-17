@@ -31,4 +31,26 @@
 说明：创建实例化一个GameObject
 ### 参数：
         fileName：需要被实例化的资源文件路径名
+        delayDestroyTime: 实例化后对象延迟多久自动释放（单位：秒）
 **返回值：类型GameObject, 返回实例化后的GameObject。**
+
+## DestroyObject
+说明：释放对象接口，支持释放实例化的GameObject,ResourceMgr.Instance.LoadXXX，rtRefAdd的所有对象，也支持Component的释放。
+     所有对象的释放都可以采用这个接口。
+### 参数：
+        obj: 需要释放的对象
+
+## LoadPrefab
+说明：同步读取GameObject原始对象
+### 参数：
+        fileName：读取的原始对象路径文件名
+        cacheType：资源CACHE类型
+**返回值：类型GameObject, 返回原始对象。**
+
+## LoadPrefabAsync
+说明：异步读取GameObject原始对象
+### 参数：
+        fileName：读取的原始对象路径文件名
+        onProcess：读取进度
+        cacheType：资源CACHE类型
+**返回值：类型bool, 返回是否出现错误。**
