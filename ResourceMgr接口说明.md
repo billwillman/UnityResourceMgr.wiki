@@ -59,8 +59,8 @@ ResourceMgr.Instance.CreateGameObjectAsync("resource/flag.prefab", null);
         cacheType：资源CACHE类型
 **返回值：类型GameObject, 返回原始对象。**
 ### 示例：读取一个Resource/Flag.prefab的原始对象
-var obj = ResourceMgr.Instance.LoadPrefab("resources/flag.prefab"， ResourceCacheType.rctRefAdd);
-ResourceMgr.Instance.Destroy(obj);
+      var obj = ResourceMgr.Instance.LoadPrefab("resources/flag.prefab"， ResourceCacheType.rctRefAdd);
+      ResourceMgr.Instance.Destroy(obj);
 
 ## LoadPrefabAsync
 说明：异步读取GameObject原始对象
