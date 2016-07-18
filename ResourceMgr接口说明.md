@@ -69,3 +69,45 @@ ResourceMgr.Instance.CreateGameObjectAsync("resource/flag.prefab", null);
         onProcess：读取进度
         cacheType：资源CACHE类型
 **返回值：类型bool, 返回是否出现错误。**
+
+## LoadTexture
+
+## LoadTextureAsync
+
+## LoadMaterial
+
+## LoadMaterialAsync
+
+## LoadAudioClip
+
+## LoadAudioClipAsync
+
+## LoadBytes
+
+## LoadBytesAsync
+
+## LoadText
+
+## LoadTextAsync
+
+## LoadAnimationClip
+
+## LoadAnimationClipAsync
+
+## LoadAniController
+
+## LoadAniControllerAsync
+
+## LoadShader
+
+## LoadShaderAsync
+
+## LoadShaderVarCollection
+
+## LoadShaderVarCollectionAsync
+
+## UnloadUnUsed
+
+## PreLoadAndBuildAssetBundleShaders
+
+## PreLoadAssetBundle
