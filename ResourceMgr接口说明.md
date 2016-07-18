@@ -71,43 +71,63 @@ ResourceMgr.Instance.CreateGameObjectAsync("resource/flag.prefab", null);
 **返回值：类型bool, 返回是否出现错误。**
 
 ## LoadTexture
+说明：同步读取纹理对象
 
 ## LoadTextureAsync
+说明：异步读取纹理对象
 
 ## LoadMaterial
+说明：同步读取材质对象
 
 ## LoadMaterialAsync
+说明：异步读取材质对象
 
 ## LoadAudioClip
+说明：同步读取声音
 
 ## LoadAudioClipAsync
+说明：异步读取声音
 
 ## LoadBytes
+说明：同步读取byte[]二进制
 
 ## LoadBytesAsync
+说明：异步读取byte[]二进制
 
 ## LoadText
+说明：同步读取UTF8字符串文本
 
 ## LoadTextAsync
+说明：异步读取UTF8字符串文本
 
 ## LoadAnimationClip
+说明：同步读取动画片段
 
 ## LoadAnimationClipAsync
+说明：异步读取动画片段
 
 ## LoadAniController
+说明：同步读取动画Controller
 
 ## LoadAniControllerAsync
+说明：异步读取动画Controller
 
 ## LoadShader
+说明：同步读取SHADER
 
 ## LoadShaderAsync
+说明：异步读取SHADER
 
 ## LoadShaderVarCollection
+说明：同步读取ShaderVarCollection
 
 ## LoadShaderVarCollectionAsync
+说明：异步读取ShaderVarCollection
 
 ## UnloadUnUsed
 
 ## PreLoadAndBuildAssetBundleShaders
+说明：预加载AssetBundle Shader，先LoadConfigs后再预加载
 
 ## PreLoadAssetBundle
+说明：预加载某个AssetBundle
